@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Navigation Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="navbar" id="navbar">
+      <a class="brand" href="#home">Northstar</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="eyebrow">Smooth scrolling experience</p>
+          <h1>Build a standout navigation bar that adapts as you move.</h1>
+          <p>
+            This demo uses HTML, CSS, and JavaScript to create a fixed navbar that reacts to scroll and hover interactions.
+          </p>
+        </div>
+      </section>
+
+      <section class="content" id="about">
+        <h2>About</h2>
+        <p>
+          A polished menu helps users navigate faster and makes your landing page feel more dynamic.
+        </p>
+      </section>
+
+      <section class="content alt" id="services">
+        <h2>Services</h2>
+        <p>
+          The bar becomes darker when you scroll and brightens when a link is hovered, giving clear feedback instantly.
+        </p>
+      </section>
+
+      <section class="content" id="contact">
+        <h2>Contact</h2>
+        <p>
+          Try scrolling the page or hovering over each menu item to see the interactive effect in action.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
